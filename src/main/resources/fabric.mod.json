@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "exchangelife",
+  "version": "${version}",
+  "name": "Exchange Life",
+  "description": "Server-side multi-life SMP system with an anonymous single-slot life market.",
+  "authors": ["Exchange Life SMP"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.exchangelife.ExchangeLife"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

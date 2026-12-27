@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "exchangelife-test",
+  "version": "1.0.0",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["com.exchangelife.test.MarketGameTest", "com.exchangelife.test.SessionGameTest", "com.exchangelife.test.TransferGameTest", "com.exchangelife.test.ShopGameTest"]
+  },
+  "depends": { "exchangelife": "*" }
+}
